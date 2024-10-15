@@ -30,5 +30,8 @@
 
 ![Vangogh-website4](https://github.com/user-attachments/assets/1d1a2364-1606-4205-9f0c-110b7028f077)
 
-
+Also When tabbing through the page, the screen reader is reading the items in hidden dropdown menus (like Boeken, Prints, etc.), even though the menus aren’t visually open.
+![Vangogh-website4](https://github.com/user-attachments/assets/ea1f1d2e-5d1a-4898-a94a-d4332d8c3cb0)
+### Fix:
+> Add aria-hidden="true" to these dropdown elements when they’re closed. This will stop the screen reader from reading them. When the user opens the menu, change it to aria-hidden="false". This way, the screen reader only reads what’s visible.
 
