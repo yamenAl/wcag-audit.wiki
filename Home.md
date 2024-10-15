@@ -1,0 +1,20 @@
+# **Accessibility Report for Van Gogh Museum Website**
+
+![Vangogh-website](https://github.com/user-attachments/assets/a90bbaf2-aa15-494b-8fc0-f2e91f3f6960)
+
+## Problems Findings:
+1. ### ARIA Issues:
+> Elements with ARIA roles like div.main-navigation-mobile-header, ul.main-navigation-mobile-buttons, and a.main-navigation-mobile-logo are missing required child roles, affecting accessibility for screen readers.
+
+> The button.btn-icon is not contained within its required parent element.
+
+![vangogh-website2](https://github.com/user-attachments/assets/f514cf66-2ad3-43c5-b918-27a59dc98767)
+
+* Solution:
+> Ensure all ARIA roles have their required children by reviewing the ARIA specification for these elements.
+> Correct the button’s parent role for better navigation by assistive technologies.
+
+2. Navigation:
+> Heading Structure: The heading hierarchy is not in sequential order, particularly with h3.heading-5.logo-block-title.
+* Solution:
+> Adjust heading levels to maintain sequential order (e.g., from h2 to h3) to enhance screen reader usability.
