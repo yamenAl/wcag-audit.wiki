@@ -1,8 +1,7 @@
 # **Accessibility Report for Van Gogh Museum Website**
 
 ![Vangogh-website](https://github.com/user-attachments/assets/a90bbaf2-aa15-494b-8fc0-f2e91f3f6960)
-
-##1.Lighthouse test:
+1. ## Lighthouse test:
 1.1. ### ARIA Issues:
 > Elements with ARIA roles like div.main-navigation-mobile-header, ul.main-navigation-mobile-buttons, and a.main-navigation-mobile-logo are missing required child roles, affecting accessibility for screen readers.
 ![vangogh-website2](https://github.com/user-attachments/assets/f514cf66-2ad3-43c5-b918-27a59dc98767)
