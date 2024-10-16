@@ -35,7 +35,7 @@ Also When tabbing through the page, the screen reader is reading the items in hi
 ### Fix:
 > Add aria-hidden="true" to these dropdown elements when they’re closed. This will stop the screen reader from reading them. When the user opens the menu, change it to aria-hidden="false". This way, the screen reader only reads what’s visible.
 
-## 1. Passed audits:
+## 3. Passed audits:
 * Image elements have [alt] attributes
 * Document has a <title> element
 * <html> element has a [lang] attribute
